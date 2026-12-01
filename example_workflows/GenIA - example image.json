@@ -1,5 +1,5 @@
 {
- "id": "fc5565f7-8bc6-4e34-af39-a7205572ae56",
+ "id": "4cd63ded-8a75-4269-a994-d8669f84e95b",
  "revision": 0,
  "last_node_id": 6,
  "last_link_id": 7,
@@ -80,10 +80,10 @@
     "Node name for S&R": "GenIAExampleScene"
    },
    "widgets_values": [
-    "image/sloth"
+    "image/lab_duo"
    ],
    "widgets_values_named": {
-    "scene": "image/sloth"
+    "scene": "image/lab_duo"
    }
   },
   {

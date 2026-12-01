@@ -104,7 +104,7 @@ class GenIAExampleScene(IO.ComfyNode):
     @classmethod
     def define_schema(cls):
         scenes = bridge.example_scenes()
-        default = "image/sloth" if "image/sloth" in scenes else next(iter(scenes), None)
+        default = "image/lab_duo" if "image/lab_duo" in scenes else next(iter(scenes), None)
         return IO.Schema(
             node_id="GenIAExampleScene",
             display_name="GenIA Example Scene",
